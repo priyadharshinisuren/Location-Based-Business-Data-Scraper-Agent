@@ -1,8 +1,10 @@
-equests>=2.31
-pandas>=2.0
-openpyxl>=3.1
-streamlit>=1.35
-streamlit-js-eval>=0.1.7
-anthropic>=0.40
-python-dotenv>=1.0
+streamlit
+pandas
+requests
+googlemaps
+openpyxl
+python-dotenv
 anthropic
+streamlit-js-eval
+equests
+requests
