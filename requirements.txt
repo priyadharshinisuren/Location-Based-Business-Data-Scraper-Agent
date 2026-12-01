@@ -6,5 +6,4 @@ openpyxl
 python-dotenv
 anthropic
 streamlit-js-eval
-equests
 requests
